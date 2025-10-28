@@ -1,0 +1,1 @@
+execute as @a[tag=run] at @s if score @p suika matches 1.. run function suika:game/end

@@ -1,0 +1,3 @@
+execute if score #count orange matches 2 run tellraw @a[tag=run] {"text":"","extra":[{"text":"あなたの役割は","color":"white"},{"text":"実行役","color":"red"},{"text":"です","color":"white"}]}
+execute if score #count orange matches 2 run tellraw @a[tag=odr] {"text":"","extra":[{"text":"あなたの役割は","color":"white"},{"text":"指示役","color":"blue"},{"text":"です","color":"white"}]}
+scoreboard players add #count orange 1
